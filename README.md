@@ -3,7 +3,8 @@
 ## Student Information
 - **Name:** Shakira Garcia
 - **Student ID:** 008218438
-- - **Repository Link:** https://github.com/shakira-garcia/DictionaryBenchmark.git
+- **Repository Link:** https://github.com/shakira-garcia/DictionaryBenchmark
+
 
 ---
 
