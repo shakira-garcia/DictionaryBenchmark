@@ -1,0 +1,21 @@
+# ninja log v5
+1	4152	7775149008756611	CMakeFiles/Test_Project.dir/main.cpp.obj	a4d55c468956039c
+9	438	7775152779083806	CMakeFiles/DictionaryBenchmark.dir/SortedVectorDict.cpp.obj	cea987618bd6c8cc
+53	447	7775152779211348	CMakeFiles/DictionaryBenchmark.dir/SortedLinkedListDict.cpp.obj	654cac125d884fe5
+43	831	7775152783050354	CMakeFiles/DictionaryBenchmark.dir/UnsortedLinkedListDict.cpp.obj	ca608999b7e81dc0
+0	1048	7775152785199206	CMakeFiles/DictionaryBenchmark.dir/UnsortedVectorDict.cpp.obj	3ebeb0588414e878
+17	1767	7775152792399861	CMakeFiles/DictionaryBenchmark.dir/main.cpp.obj	1d4c1c1c1ecff4aa
+1769	2727	7775152801934451	DictionaryBenchmark.exe	4f5fdce22724a3d9
+703	3879	7780804785088011	CMakeFiles/DictionaryBenchmark.dir/UnsortedLinkedListDict.cpp.obj	ca608999b7e81dc0
+695	3881	7780804785088011	CMakeFiles/DictionaryBenchmark.dir/SortedLinkedListDict.cpp.obj	654cac125d884fe5
+687	3882	7780804785077517	CMakeFiles/DictionaryBenchmark.dir/SortedVectorDict.cpp.obj	cea987618bd6c8cc
+45	3887	7780804785181969	CMakeFiles/DictionaryBenchmark.dir/UnsortedVectorDict.cpp.obj	3ebeb0588414e878
+292	12127	7780804867571765	CMakeFiles/DictionaryBenchmark.dir/main.cpp.obj	1d4c1c1c1ecff4aa
+3	734	7780806703071250	CMakeFiles/DictionaryBenchmark.dir/UnsortedLinkedListDict.cpp.obj	ca608999b7e81dc0
+735	1452	7780806710142224	DictionaryBenchmark.exe	4f5fdce22724a3d9
+4	3284	7780825089583845	CMakeFiles/DictionaryBenchmark.dir/SortedVectorDict.cpp.obj	cea987618bd6c8cc
+3285	4970	7780825106853295	DictionaryBenchmark.exe	4f5fdce22724a3d9
+5	4518	7780860946066383	CMakeFiles/DictionaryBenchmark.dir/main.cpp.obj	1d4c1c1c1ecff4aa
+4519	6612	7780860967213404	DictionaryBenchmark.exe	4f5fdce22724a3d9
+427	14824	7780870448401791	CMakeFiles/DictionaryBenchmark.dir/main.cpp.obj	1d4c1c1c1ecff4aa
+14826	23057	7780870539202092	DictionaryBenchmark.exe	4f5fdce22724a3d9
